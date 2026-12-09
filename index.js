@@ -24,3 +24,6 @@ function refresh() {
    countEl.textContent = 0;
 
 }
+window.increment = increment;
+window.save = save;
+window.refresh = refresh;
