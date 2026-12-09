@@ -17,6 +17,7 @@ img {
 }
 
 .container {
+  display:flex;
   background:white;
   width: 80%;
   padding: 20px;
