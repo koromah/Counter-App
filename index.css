@@ -9,6 +9,7 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
+    width:50%;
 
 }
 
@@ -18,7 +19,7 @@ img {
 
 .container {
   background:white;
-  width:60%;
+  width:80%;
   padding: 20px;
   border: 1px solid #857c7c;
   border-radius: 10px;
