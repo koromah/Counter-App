@@ -4,22 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title> Counter App</title>
-    <link rel="stylesheet" href="index.css">
     <link rel="icon" type="image/png" href="images/logo2.jpg">
+    <link rel="stylesheet" href="index.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_" />
 </head>
 <body>
 <div class="card">
     <img src="images/logo2.jpg" alt="">
-    <div class="container">
-            <h1>COUNTER</h1>
-            <h2 id="count-el">0</h2>
-            <button id="increment-btn" onclick="increment()">INCREMENT</button>
-            <button id="save-btn" onclick="save()">SAVE</button>
-            <button id="refresh-btn" onclick="refresh()"><span class="material-symbols-outlined" style="font-size:13px;font-weight: bold;color: chartreuse;">refresh</span></button>
-            <p id="save-el">Previous Entries : </p>
-    </div> 
- </div>   
+     <h1>COUNTER</h1>
+     <h2 id="count-el">0</h2>
+<div class="btn">
+    <button id="increment-btn" onclick="increment()">INCREMENT</button>
+    <button id="save-btn" onclick="save()">SAVE</button>
+</div>  
+    <p id="save-el">Previous Entries : </p>
+    <button id="refresh-btn" onclick="refresh()"><span class="material-symbols-outlined" style="font-size:13px;font-weight: bold;color: chartreuse;">refresh</span></button>        
+</div>   
+
     <script type="module" src="index.js"></script>
 </body>
 </html>
